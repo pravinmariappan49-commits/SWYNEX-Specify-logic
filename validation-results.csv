@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"reset=0,enable=1,a=1,b=1 -> y=1 (comb, reg, CSV control ACCEPT)",T01_comb_T08=1 | T01_reg_T08=1 | T01_csv_control=ACCEPT,PASS,sim.log: T01_comb_T08; sim.log: T01_reg_T08; csv_check.log: T01_csv_control
+T02,Missing or empty input,"empty CSV field REJECTED, not repaired; floating (Z) input -> y=0",T02_csv_missing=REJECT | T02_comb_Z=0 | T02_reg_Z=0,PASS,csv_check.log: T02_csv_missing; sim.log: T02_comb_Z; sim.log: T02_reg_Z
+T03,Constraint violation,a=2 REJECTED in CSV; X on input_a/reset -> y=0 (no X reaches output),T03_csv_violation=REJECT | T03_comb_Xa=0 | T03_comb_Xreset=0 | T03_reg_Xreset=0,PASS,csv_check.log: T03_csv_violation; sim.log: T03_comb_Xa; sim.log: T03_comb_Xreset; sim.log: T03_reg_Xreset
+V04,Exhaustive combinational (extra),16/16 rows match practice-data.csv,V04_csv_truth_table=16 | V04_comb_all16=16,PASS,csv_check.log: V04_csv_truth_table; sim.log: V04_comb_all16
+V05,Exhaustive registered (extra),16/16 rows match after rising edge,V05_reg_all16=16,PASS,sim.log: V05_reg_all16
+V06,Reset priority (extra),"reset=1,enable=1,a=1,b=1 -> y=0",V06_comb_T16=0 | V06_reg_T16=0,PASS,sim.log: V06_comb_T16; sim.log: V06_reg_T16
+V07,Synchronous reset timing (extra),"output holds 1 until next edge, then 0",V07_before_reset=1 | V07_reset_asserted_no_edge_yet=1 | V07_after_edge=0,PASS,sim.log: V07_before_reset; sim.log: V07_reset_asserted_no_edge_yet; sim.log: V07_after_edge

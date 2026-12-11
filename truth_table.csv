@@ -1,0 +1,17 @@
+case_id,reset,enable,input_a,input_b,expected_output_given,output_from_equation,match
+T01,0,0,0,0,0,0,yes
+T02,0,0,0,1,0,0,yes
+T03,0,0,1,0,0,0,yes
+T04,0,0,1,1,0,0,yes
+T05,0,1,0,0,0,0,yes
+T06,0,1,0,1,0,0,yes
+T07,0,1,1,0,0,0,yes
+T08,0,1,1,1,1,1,yes
+T09,1,0,0,0,0,0,yes
+T10,1,0,0,1,0,0,yes
+T11,1,0,1,0,0,0,yes
+T12,1,0,1,1,0,0,yes
+T13,1,1,0,0,0,0,yes
+T14,1,1,0,1,0,0,yes
+T15,1,1,1,0,0,0,yes
+T16,1,1,1,1,0,0,yes

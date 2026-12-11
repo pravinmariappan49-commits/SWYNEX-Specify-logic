@@ -1,0 +1,4 @@
+RESULT,V04_csv_truth_table,16,16,equation vs expected_output column in practice-data.csv
+RESULT,T02_csv_missing,REJECT,REJECT,S01: input_b missing/empty
+RESULT,T03_csv_violation,REJECT,REJECT,S02: input_a='2' not in {0,1}
+RESULT,T01_csv_control,ACCEPT,ACCEPT,S03: valid row, evaluated normally

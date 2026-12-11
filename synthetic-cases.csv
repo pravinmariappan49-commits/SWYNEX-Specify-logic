@@ -1,0 +1,4 @@
+case_id,reset,enable,input_a,input_b,expected_output,expected_status,synthetic_note
+S01,0,1,1,,1,REJECT,SYNTHETIC: input_b left empty (missing input)
+S02,0,1,2,1,1,REJECT,SYNTHETIC: input_a=2 violates the 1-bit 0/1 constraint
+S03,0,1,1,1,1,ACCEPT,SYNTHETIC: control row - valid input

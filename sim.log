@@ -1,0 +1,15 @@
+RESULT,T01_comb_T08,1,1,reset=0 enable=1 a=1 b=1
+RESULT,T01_reg_T08,1,1,registered output after rising edge
+RESULT,V06_comb_T16,0,0,reset=1 enable=1 a=1 b=1
+RESULT,V06_reg_T16,0,0,registered output after rising edge
+RESULT,V04_comb_all16,16,16,combinational matches vs practice-data.csv
+RESULT,V05_reg_all16,16,16,registered matches vs practice-data.csv
+RESULT,T02_comb_Z,0,0,input_b floating (Z)
+RESULT,T02_reg_Z,0,0,input_b floating (Z), after edge
+RESULT,T03_comb_Xa,0,0,input_a = X
+RESULT,T03_comb_Xreset,0,0,reset = X
+RESULT,T03_reg_Xreset,0,0,reset = X, after edge
+RESULT,V07_before_reset,1,1,output high after normal edge
+RESULT,V07_reset_asserted_no_edge_yet,1,1,sync reset: output holds until edge
+RESULT,V07_after_edge,0,0,sync reset: output cleared at next rising edge
+tb/tb_ctrl_logic.v:66: $finish called at 216000 (1ps)

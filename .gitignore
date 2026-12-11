@@ -1,0 +1,5 @@
+# generated simulator binary (rebuilt by run_all.sh)
+outputs/sim.vvp
+__pycache__/
+*.pyc
+.DS_Store

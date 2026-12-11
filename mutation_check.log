@@ -1,0 +1,10 @@
+MUTATION CHECK (scratch copy, not the submitted design)
+Change: removed ~reset and the X/Z fail-safe from ctrl_comb ->  assign y = (enable & input_a & input_b);
+Result: tests detect it. Output of fill_validation.py on the mutated design:
+T01 PASS - Normal input
+T02 FAIL - Missing or empty input
+T03 FAIL - Constraint violation
+V04 FAIL - Exhaustive combinational (extra)
+V05 PASS - Exhaustive registered (extra)
+V06 FAIL - Reset priority (extra)
+V07 PASS - Synchronous reset timing (extra)
